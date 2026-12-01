@@ -1,0 +1,23 @@
+app/src/main/kotlin/adventofcode2026/Day1.kt
+  s_5bb22d092c35d0::t_45b07152c5c8cf 5-11
+  s_5bb22d092c35d0::t_7ec0e6e6329cae 2-4
+  s_5bb22d092c35d0::t_4101709e7ce1be 12-14
+gradle/libs.versions.toml
+  s_5bb22d092c35d0::t_aa057d98bfed93 1-8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "55f95da5ae307c9bb1182c374ab52ec851be85a1",
+  "prompts": {},
+  "sessions": {
+    "s_5bb22d092c35d0": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_dcd26b7e8ffejIcp2ulCqc0mS6",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "Farhan Ahmad Nurzi <farhan.nurzi@glovoapp.com>"
+    }
+  }
+}
