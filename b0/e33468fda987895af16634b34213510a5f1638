@@ -1,0 +1,19 @@
+gradle/libs.versions.toml
+  s_5bb22d092c35d0::t_7b2ed8fcc67d21 1-8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "b0e33468fda987895af16634b34213510a5f1638",
+  "prompts": {},
+  "sessions": {
+    "s_5bb22d092c35d0": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_dcd26b7e8ffejIcp2ulCqc0mS6",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "Farhan Ahmad Nurzi <farhan.nurzi@glovoapp.com>"
+    }
+  }
+}
